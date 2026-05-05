@@ -1,0 +1,67 @@
+@media (max-width: 991px) {
+  .market-hero {
+    padding: 20px 0;
+    min-height: 64vh;
+  }
+
+  .hero-search {
+    border-radius: 16px;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+
+  .hero-badges {
+    justify-content: flex-start;
+  }
+
+  .hero-content-wrap {
+    padding-top: 8px;
+  }
+
+  .hero-3d-canvas {
+    opacity: 0.82;
+  }
+
+  .sticky-filter {
+    position: static;
+  }
+}
+
+@media (max-width: 575px) {
+  .hero-title {
+    font-size: 1.8rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .hero-kicker {
+    font-size: 0.68rem;
+  }
+
+  .hero-badge {
+    font-size: 0.69rem;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+  }
+}
+
+@media print {
+  #site-header,
+  #site-footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #fff !important;
+  }
+
+  .content-card {
+    box-shadow: none !important;
+    border: 1px solid #d9d9d9 !important;
+  }
+}

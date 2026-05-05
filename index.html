@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Travel Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main>
+    <section class="market-hero">
+      <div id="hero-3d-canvas" class="hero-3d-canvas"></div>
+      <div class="hero-noise-layer"></div>
+      <div class="container py-5">
+        <div class="row align-items-end g-4 hero-content-wrap">
+          <div class="col-lg-8">
+            <span class="hero-kicker">Tripway with Live Travel Operations</span>
+            <h1 class="hero-title mb-2">Plan, Book, and Track Your Trip</h1>
+            <p class="hero-subtitle mb-4">Customize and book amazing tours with smart itinerary support.</p>
+            <form class="hero-search glass-panel">
+              <span class="hero-pin">📍</span>
+              <input id="hero-search-input" type="text" class="form-control" placeholder="Search destination, city or state (e.g. Dehradun, Uttarakhand)">
+              <button class="btn btn-danger px-4" type="button" id="hero-search-btn">Search</button>
+            </form>
+            <p class="mb-0 mt-3 text-secondary fw-medium">Top Destinations: Goa, Rishikesh, Nainital, Mussoorie, Dubai, Bali, Paris</p>
+          </div>
+          <div class="col-lg-4 text-lg-end">
+            <a href="pages/trip-input.html" class="btn btn-primary btn-lg me-2">Plan Tour</a>
+            <a href="pages/tour-packages.html" class="btn btn-outline-primary btn-lg">Tour Packages</a>
+            <div class="hero-badges mt-4">
+              <span class="hero-badge">Live Map Tracking</span>
+              <span class="hero-badge">Owner Approval Flow</span>
+              <span class="hero-badge">ETA + Route Distance</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <h2 class="section-title mb-3">Holiday Themes</h2>
+        <div class="row g-3">
+          <div class="col-6 col-md-4 col-lg-2"><div class="theme-tile fx-tilt">Beaches</div></div>
+          <div class="col-6 col-md-4 col-lg-2"><div class="theme-tile fx-tilt">Hill Stations</div></div>
+          <div class="col-6 col-md-4 col-lg-2"><div class="theme-tile fx-tilt">Adventure</div></div>
+          <div class="col-6 col-md-4 col-lg-2"><div class="theme-tile fx-tilt">Religious</div></div>
+          <div class="col-6 col-md-4 col-lg-2"><div class="theme-tile fx-tilt">Heritage</div></div>
+          <div class="col-6 col-md-4 col-lg-2"><div class="theme-tile fx-tilt">Family</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-3">
+      <div class="container">
+        <div class="brand-panel p-4">
+          <h2 class="section-title text-center mb-4">We're a growing tour package marketplace</h2>
+          <div class="row g-3 justify-content-center">
+            <div class="col-md-4">
+              <div class="metric-card fx-tilt">
+                <h3 class="mb-1">1500+</h3>
+                <p class="mb-0 text-secondary">Verified Agents</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="metric-card fx-tilt">
+                <h3 class="mb-1">50k+</h3>
+                <p class="mb-0 text-secondary">Happy Travellers</p>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="metric-card fx-tilt">
+                <h3 class="mb-1">165+</h3>
+                <p class="mb-0 text-secondary">Destinations</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+          <h2 class="section-title mb-0">Trending Tour Packages</h2>
+          <a href="pages/tour-packages.html" class="text-danger fw-semibold text-decoration-none">View all</a>
+        </div>
+        <div class="row g-3">
+          <div class="col-lg-3 col-md-6">
+            <article class="package-card fx-tilt">
+              <img src="https://images.unsplash.com/photo-1528127269322-539801943592?q=80&w=1200&auto=format&fit=crop" alt="Goa">
+              <div class="package-info">
+                <p class="small text-secondary mb-1">6 days 5 nights</p>
+                <h3 class="h6">Goa Coastal Escape</h3>
+                <p class="mb-1 text-secondary">From ₹18,500 / adult</p>
+                <a class="btn btn-sm btn-danger w-100" href="pages/trip-input.html">Get Quotes</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <article class="package-card fx-tilt">
+              <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=1200&auto=format&fit=crop" alt="Rishikesh">
+              <div class="package-info">
+                <p class="small text-secondary mb-1">5 days 4 nights</p>
+                <h3 class="h6">Rishikesh Adventure Tour</h3>
+                <p class="mb-1 text-secondary">From ₹12,500 / adult</p>
+                <a class="btn btn-sm btn-danger w-100" href="pages/trip-input.html">Get Quotes</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <article class="package-card fx-tilt">
+              <img src="https://images.unsplash.com/photo-1603262110263-fb0112e7cc33?q=80&w=1200&auto=format&fit=crop" alt="Nainital">
+              <div class="package-info">
+                <p class="small text-secondary mb-1">7 days 6 nights</p>
+                <h3 class="h6">Nainital & Kumaon Trail</h3>
+                <p class="mb-1 text-secondary">From ₹21,000 / adult</p>
+                <a class="btn btn-sm btn-danger w-100" href="pages/trip-input.html">Get Quotes</a>
+              </div>
+            </article>
+          </div>
+          <div class="col-lg-3 col-md-6">
+            <article class="package-card fx-tilt">
+              <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?q=80&w=1200&auto=format&fit=crop" alt="Dubai">
+              <div class="package-info">
+                <p class="small text-secondary mb-1">4 days 3 nights</p>
+                <h3 class="h6">Dubai City Highlights</h3>
+                <p class="mb-1 text-secondary">From ₹45,000 / adult</p>
+                <a class="btn btn-sm btn-danger w-100" href="pages/trip-input.html">Get Quotes</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-4">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-7">
+            <div class="story-highlight p-3 p-md-4 h-100 fx-tilt">
+              <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=1600&auto=format&fit=crop" alt="Story">
+              <h3 class="h5 mt-3 mb-1">Top DMC of Jammu & Kashmir</h3>
+              <p class="text-secondary mb-0">Trending stories and destination inspiration curated for planners.</p>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="content-card p-3 h-100 fx-tilt">
+              <h3 class="h5 mb-3">Our Trending Stories</h3>
+              <div class="story-list-item">Top 10 countries you can visit in May 2026</div>
+              <div class="story-list-item">Escape Together: Romantic weekend getaways</div>
+              <div class="story-list-item">Top 10 things to do in Goa in 2026</div>
+              <div class="story-list-item mb-0">Sea of Stars Maldives: A natural wonder</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div class="ai-banner p-4 p-md-5">
+          <div class="row align-items-center">
+            <div class="col-lg-7">
+              <p class="small text-uppercase text-danger fw-semibold mb-2">Smoothness Matters!</p>
+              <h2 class="display-6 fw-semibold mb-2">Craft Your Trip In Minutes</h2>
+              <p class="lead mb-4">Receive tailor-made itineraries and start planning your dream vacation quickly.</p>
+              <a href="pages/trip-input.html" class="btn btn-danger btn-lg">Start A Trip With STP</a>
+            </div>
+            <div class="col-lg-5 text-lg-end mt-4 mt-lg-0">
+              <img class="img-fluid rounded-4" src="https://images.unsplash.com/photo-1488085061387-422e29b40080?q=80&w=1200&auto=format&fit=crop" alt="AI Planning">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r155/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/home-3d.js"></script>
+  <script>
+    document.getElementById("hero-search-btn").addEventListener("click", () => {
+      const value = document.getElementById("hero-search-input").value.trim();
+      if (!value) return;
+      localStorage.setItem("stp_quick_search_destination", value);
+      globalThis.location.href = "pages/trip-input.html";
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Trip Status | Smart Travel Planner</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body data-page="live">
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero py-4">
+      <div class="container">
+        <h1 class="page-title h2 mb-1">Live Trip Status</h1>
+        <p class="text-secondary mb-0">Planner sees updates pushed by cab owner for each booking/day.</p>
+      </div>
+    </section>
+
+    <section class="py-5">
+      <div class="container">
+        <div id="live-access-denied" class="content-card p-4 d-none">
+          <p class="mb-2 fw-medium">Access restricted</p>
+          <p class="mb-0 text-secondary">Only Planner account can view live trip updates.</p>
+        </div>
+
+        <div id="live-content" class="d-none">
+          <div class="content-card p-4 mb-4">
+            <div class="d-flex justify-content-between align-items-center">
+              <h2 class="h5 mb-0">Ongoing Journey Updates</h2>
+              <button id="refresh-live" class="btn btn-sm btn-outline-primary">Refresh Live Updates</button>
+            </div>
+          </div>
+          <div class="content-card p-4 mb-4">
+            <h3 class="h6 mb-3">Live Cab Tracking Map</h3>
+            <div id="live-map" style="height: 340px; border-radius: 12px;"></div>
+            <p id="live-map-meta" class="small text-secondary mt-2 mb-0"></p>
+            <p id="live-cab-meta" class="small text-secondary mt-1 mb-0"></p>
+          </div>
+          <div class="content-card p-4 mb-4">
+            <div class="d-flex justify-content-between align-items-center">
+              <h3 class="h6 mb-0">Traveller Notifications</h3>
+              <button id="refresh-live-notifications" class="btn btn-sm btn-outline-primary">Refresh Notifications</button>
+            </div>
+            <div id="live-notifications" class="mt-3"></div>
+          </div>
+          <div id="live-updates" class="row g-3"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="../assets/js/app.js"></script>
+  <script src="../assets/js/storage.js"></script>
+  <script src="../assets/js/live-status.js"></script>
+</body>
+</html>
